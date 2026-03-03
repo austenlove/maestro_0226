@@ -1,0 +1,194 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="_01_sentiment_analysis" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="_01_sentiment_analysis_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CFBC45271E2_v1_sub_sentimentminus_signanalysis_Create.Bundle;assembly=CFBC45271E2_v1_sub_s.WJKgCKq9pC1xLIIj1LiUPu2" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CFBC45271E2_v1_sub_sentimentminus_signanalysis_Create.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CFBC45271E2_v1_sub_sentimentminus_signanalysis_Create.Bundle</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.CFBC45271E2_v1_sub_chat_sub_completion_Create.Bundle</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>CFBC45271E2_v1_sub_s.wZjd61avxFM1tZBzh1N7kbv2</AssemblyReference>
+      <AssemblyReference>CFBC45271E2_v1_sub_c.JJMCJ1XiwlF1aMvGDYD80f4</AssemblyReference>
+      <AssemblyReference>CFBC45271E2_v1_sub_s.WJKgCKq9pC1xLIIj1LiUPu2</AssemblyReference>
+      <AssemblyReference>CFBC45271E2_v1_sub_s.v5kvG41sOOQ1jcqTx35mxE6</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="_01_sentiment_analysis" sap:VirtualizedContainerService.HintSize="870,631.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="out_str_SA_overallSentiment" />
+      <Variable x:TypeArguments="x:String" Name="out_str_SA_sentimentBreakDown" />
+      <Variable x:TypeArguments="s:Nullable(x:Int64)" Name="out_SA_confiLv" />
+      <Variable x:TypeArguments="s:String[]" Name="out_arr_SA_keyPhrase" />
+      <Variable x:TypeArguments="x:String" Name="out_SA_analysis" />
+      <Variable x:TypeArguments="s:String[]" Name="out_arr_SA_undertones" />
+      <Variable x:TypeArguments="uiascb:v1_sub_sentimentminus_signanalysis_Create" Name="out_SA_signAnalysis" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACs1XUW8TRxD+K6t7rGwTmwTUSDzEBooh1C4O8IBQtPFt7MPnO7O3Z+JGkUy5VG4SVBfhYlocmcohgCLVFYG6Ev1D2b3/0Nnz2jhxYnhLZcne252dm++bb3bHq9plg5i6k7Athg2LUG12VcsQTLN5vGSS/qI2e+duSEtaJZcNJ1a1b3GRaLNa0daJGYxD2kXDKZm4olb429f8cQ+J1j5/5clV4mSpUWKGbcGq+GFP/PbGb7SReNQS3l9+s4Hmkkht4s0633iKkhfF9jrfrPHNTkQ6QqLx0t/s8n88+Q0GB/tV0e3y+gskPrzg7R0kOr8g/0lN7Nak+UG3KrZ3EP/xiWhVlW/+8gU66HX5OwjN64h2g9ebYrfKd7dCSPxe9xtN6bjv7uDdR+Svb4mNjr/RE8/qiD/t8tZHBPHwnZ5yKFoeeGr7j1oBmloTie2a2Hg/iHvEqu35z5vyDW/21RukU9F86P+6Exh0vHEHQN1CpSQZdRg1rBw8Z2zKUlSX6QpHpyS1y9g12S1sutIuV2LhmUg0HJuKzYSj0XD0LOyZt+2CW5L5TS3dI1k2mj9nuD5wEUzDbBqzPDyeyRF2/bCl3C+VoOkjWb+7FuTZyEGKV8EQ6/GKCk6bZdQlIe2SJZV10yE0VSaUGjoZrKRtx1DqSFOjiGlFA3eB5OayckEpMZiZt7NYGX/nEjANaSkrga0ydgb+ks51wvK2nsYUYmOSLbmwFhqKl5EVNqbbBTV5SK4LeYKkNWI2WiIIW9isfE90tGxT5BCLGUX4mpypaEi7Qe67BiX6IMKjSOK2DpgBYsplx1bb8FVzMgDHcCI2kIhNMzNYyDA6hgh0x7tN0X4oWj2oiTqIfgxgfxokWgcBiudQLW1ZQrz3FPk/7/mN158FN8z7Wh8ocSDny9h0AOgN4pQgf8NUD54TLsXsZD76NIyldiSD44QMZ+KU4IJuP7COo0TB5R884bXGyeg9hlUgLAQW1cEQzhb+6t/+cL+FxK4nam3RgnKtNSezEztVRrK2tQxlZmXJPCkHVX1EHptt/kdXohCd6hgXfYoCmKMyOrpJoTcsRnIA+RD8s4DDpkXM+gbnprVT5aNAKuk8xQ5xQBl3vro7RojfeC8299DB+z2+1zupUhQvz+rCg9tns8XfefIeOrRXsiZ/tuvi2f6nq2yyWKb/N6WE1WD8aj+hbI4wg/hW1W8AO4Df6wUjr8Pfrk/GP3OqmF0LgmC2NUEcryGtY9j99cfDNkEqQnIBXQUogv/Z43tw68Pop6ZoPAczeb4e/N1TN/9kOs6dkhyuGmyxHJ2dHVIUPlEOkw/TT/BuGrKdiCTlGQHRwXKG0LKRJRF5v5fh8idOJHP7ErwwGCYuxxPTM7Hz0UsxCGXRcZcWh9EUDct1FiUvg7AWE3DgMxKJQwpNEvniDSF03Hsit69eyyWu3f+6lIiuzCeT96Lzxs20GwuhW4Q6EPqFaGRKfmA7dDcuJRcs4jK4i0Mo7S6ZRvYaqSzYBWJdsFxTHrqfy9wXpkj2NZCbwFolTXZdScthGI74YbMD5quaihW8BdGCM+j0Lej+bArhwbRrlCAlYfWDDaoXwEilo6LyNtBS6HDreKI6rjBW6rdespWzATMEKJGZBvRMA+fKy7BzQYMalFHibJ7oIy2pRLM2mI9T+wH0j0lGimpe9YuASfWIaZwt4BwZxR87e5gA9f6+KNE3xIK/H6P/L0ZtR/2cnw789KmYXAhfRleqBC2cSnpfkmMcpjILI814OXrmWEfz2Mq5gBpsCjY8X8craXjMAOvQg0zBH4Ur2AnaIjhlEnmwlrwqOcq2N27a2ULA4Np/pGU/exoOAAA=" ConnectionId="8312d609-4de4-4c2c-939f-53fbc45271e2" DisplayName="Sentiment Analysis" sap:VirtualizedContainerService.HintSize="449.6,268" sap2010:WorkflowViewState.IdRef="ConnectorActivity_2" UiPathActivityTypeId="2141cadf-6675-3876-bd1f-14adadee2c79">
+      <isactr:ConnectorActivity.FieldObjects>
+        <isactr:FieldObject Name="text" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" xml:space="preserve">안녕하세요 고객님
+
+Microsoft Online Services 고객 지원을 담당하고 있는 유안하 입니다.​
+
+ 
+
+고객님의 케이스 번호는 TrackingID#2509220030007094
+
+해당 서비스 요청내용은 비용 청구 문의 입니다.
+
+ 
+
+30일 평가판 기간 종료 이후 유료로 전환되었으나 고객님께서 구독 취소하신 Microsoft 365 Business Standard 제품이 확인됩니다.
+
+ 
+
+해당 구독은 이미 활성화 상태로 전환되었다면 당일 취소 처리가 되어도 다음날 청구서 발행과 결제 과정을 거친 뒤 다시 환불이 이루어집니다. 
+
+정상 취소된 내역이 반영되어 결제 금액 22,308원은 다음 달 환불 예정이나 더욱 빨리 환불  받아보실 수 있도록 처리해드리겠습니다. 
+
+ 
+
+해외 결제 건인 까닭에 환불 일자는 카드사 영업일 기준 빠르면 3일 최대 2주 내로 예상됩니다. 
+
+ 
+
+마이크로소프트가 원화 금액을 청구하는 과정에서 달러 환전을 거칠 때 부과되는 수수료로 인하여 청구서상 금액과 실 결제 금액, 최종 환불 금액이 다를 수 있습니다.
+
+이 지점에 고객님께 너그러운 양해를 구합니다. 
+
+ 
+
+ 
+
+위 답변이 고객님의 문의 해결에 도움이 되었기를 바라는 마음입니다.
+
+추가 문의가 있거나 지원 종료를 원하실 경우 회신 부탁드립니다.
+
+ 
+
+좋은 하루 보내시길 바라며,
+
+마이크로소프트를 찾아 주셔서 감사합니다.</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="modelName" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">gpt-5.1-2025-11-13</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_overallSentimentStr" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String">[out_str_SA_overallSentiment]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_sentimentBreakdownStr" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String">[out_str_SA_sentimentBreakDown]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_confidenceLevel" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="s:Nullable(x:Int64)">[out_SA_confiLv]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_keyPhrasesStr_array" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="s:String[]">[out_arr_SA_keyPhrase]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_analysis" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String">[out_SA_analysis]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_sentimentAnalysis_sub_undertonesStr_array" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="s:String[]">[out_arr_SA_undertones]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="Jit_v1_sub_sentimentminus_signanalysis" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="uiascb:v1_sub_sentimentminus_signanalysis_Create">[out_SA_signAnalysis]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+      </isactr:ConnectorActivity.FieldObjects>
+    </isactr:ConnectorActivity>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="449.6,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;전반적인 감정 : &quot; + out_str_SA_overallSentiment]" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="449.6,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;핵심구문 : &quot; + String.Join(&quot;,&quot;, out_arr_SA_keyPhrase)]" />
+  </Sequence>
+</Activity>

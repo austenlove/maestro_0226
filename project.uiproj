@@ -1,0 +1,6 @@
+{
+  "Name": "maestro_0226",
+  "ProjectType": "Process",
+  "Description": "빈 프로세스",
+  "MainFile": "Main.xaml"
+}

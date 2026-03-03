@@ -1,0 +1,189 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="_04_contents_generation" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="_04_contents_generation_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.CFBC45271E2_v2_sub_generateChatCompletion_Create.Bundle;assembly=CFBC45271E2_v2_sub_g.Ko6sl2XVoxB1S8iFMTJRWt3" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="_04_contents_generation" sap:VirtualizedContainerService.HintSize="870,671.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="자동 답변 초안 생성기" sap:VirtualizedContainerService.HintSize="511.2,648" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="477.6,149.6" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+        <ui:MultipleAssign.AssignOperations>
+          <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+            <ui:AssignOperation To="{x:Null}" Value="{x:Null}" sap2010:WorkflowViewState.IdRef="AssignOperation_1" />
+          </scg:List>
+        </ui:MultipleAssign.AssignOperations>
+      </ui:MultipleAssign>
+      <isactr:ConnectorActivity Configuration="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" ConnectionId="8312d609-4de4-4c2c-939f-53fbc45271e2" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="477.6,415.2" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+        <isactr:ConnectorActivity.FieldObjects>
+          <isactr:FieldObject Name="modelName" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="prompt" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+          <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+          <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+          <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+          <isactr:FieldObject Name="topK" Type="FieldArgument" />
+          <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">None</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="_file" Type="FieldArgument" />
+          <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+          <isactr:FieldObject Name="topP" Type="FieldArgument" />
+          <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+          <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+          <isactr:FieldObject Name="top_p" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="instruction" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">You are a helpful assistant</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="temperature" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Double">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="n" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="_stop" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_text" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+        </isactr:ConnectorActivity.FieldObjects>
+      </isactr:ConnectorActivity>
+    </Sequence>
+  </Sequence>
+</Activity>
